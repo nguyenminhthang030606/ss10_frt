@@ -1,0 +1,90 @@
+.news-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.news-card {
+    width: 100%;
+    max-width: 450px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.main-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.category-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 6px 14px;
+    font-size: 12px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.author-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-name {
+    font-weight: 700;
+    font-size: 14px;
+    color: #333;
+}
+
+.post-date {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.post-title {
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+}
+
+.post-title a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 22px;
+    font-weight: 700;
+    transition: color 0.2s;
+}
+
+.post-title a:hover {
+    color: #555;
+}
+
+.post-excerpt {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}

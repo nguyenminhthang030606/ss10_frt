@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card-container {
+    width: 800px;
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card-image {
+    position: relative;
+    height: 450px;
+    background-image: url('https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=2831&auto=format&fit=crop'); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.8) 100%);
+    z-index: 1;
+}
+
+.category-tag, .card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.category-tag {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 8px 16px;
+    font-size: 14px;
+    text-transform: uppercase;
+    background-color: rgba(0,0,0,0.2);
+    width: fit-content;
+}
+
+.card-content {
+    margin-top: auto;
+}
+
+.meta-info {
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    max-width: 90%;
+}
+
+.description {
+    font-size: 16px;
+    color: #eee;
+    font-weight: 300;
+    max-width: 80%;
+    line-height: 1.4;
+}
+
+.card-footer {
+    padding: 20px 40px;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.page-numbers {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #888;
+    transition: all 0.3s ease;
+}
+
+.nav-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn.prev {
+    background-color: #dcdcdc;
+    color: #fff;
+}
+
+.nav-btn.next {
+    background-color: #222;
+    color: #fff;
+}
+
+.nav-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.page-num {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.page-num.active {
+    background-color: #000;
+    color: #fff;
+    font-weight: bold;
+}
+
+.page-num:hover:not(.active) {
+    background-color: #e0e0e0;
+    color: #000;
+}
